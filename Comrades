@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Clothing Store</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+.card img {
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Clothing Store</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Shirt">
+        <h3>Stylish Shirt</h3>
+        <p>₹999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>₹1499</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Jacket">
+        <h3>Winter Jacket</h3>
+        <p>₹2499</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Clothing Store</p>
+</footer>
+
+</body>
+</html>
